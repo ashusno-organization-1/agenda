@@ -73,6 +73,9 @@ _Kudos for making the comparison chart goes to [Bull](https://www.npmjs.com/pack
 
 # Installation
 
+
+
+
 Install via NPM
 
     npm install @hokify/agenda
