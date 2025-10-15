@@ -22,6 +22,7 @@ it differs from the original version in following points:
 - uses a database abstraction layer behind the scene
 - does not create a database index by default, you can set `ensureIndex: true` when initializing Agenda
   or run manually:
+  
 
 ```
 db.agendaJobs.ensureIndex({
