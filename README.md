@@ -6,6 +6,7 @@
 
 <p align="center">
   A light-weight job scheduling library for Node.js
+  
 </p>
 
 This was originally a fork of agenda.js,
